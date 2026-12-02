@@ -1,13 +1,13 @@
 <div align="center">
 
-
+<!-- Animated Typing Text -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Graduando+em+Sistemas+de+Informa%C3%A7%C3%A3o+%40+IFC;Desenvolvendo+APIs+com+Python+e+Node.js;Consultas+SQL%2C+Dashboards+de+BI+e+Automa%C3%A7%C3%A3o" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Information+Systems+Undergrad+%40+IFC;Building+APIs+with+Python+%26+Node.js;SQL+Queries%2C+BI+Dashboards+%26+Automation" alt="Typing SVG" />
 </a>
 
 <br/>
 
-
+<!-- Contact Badges -->
 <a href="https://www.linkedin.com/in/felipe-batista-limas-067398226/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -19,30 +19,29 @@
 
 ---
 
-### 👨‍💻 Sobre Mim
+### 👨‍💻 About Me
 
-Sou estudante de **Bacharelado em Sistemas de Informação** no Instituto Federal Catarinense (IFC - Campus Araquari) e moro em Joinville/SC.
+I'm an **Information Systems** undergraduate student at Instituto Federal Catarinense (IFC - Araquari Campus), based in Joinville, Brazil.
 
-Atuo na interseção entre **desenvolvimento backend** e **inteligência de dados**, construindo APIs RESTful, modelando bancos de dados relacionais e estruturando consultas SQL, dashboards analíticos e fluxos de processos automatizados.
+I work at the intersection of **backend development** and **data intelligence**, building RESTful APIs, modeling relational databases, and crafting SQL queries, analytical dashboards, and automated workflow processes.
 
-- 🔭 **Atualmente trabalhando com:** Consultas em PostgreSQL, painéis analíticos (BI) e automação de workflows.
-- 🌱 **Aprofundando estudos em:** Arquitetura de APIs com Python (FastAPI & Django REST) e Node.js (Express).
-- ⚡ **Fora do código:** Natação, ciclismo, voluntariado no Movimento Escoteiro.
+- 🔭 **Currently working with:** PostgreSQL queries, analytical dashboards (BI), and workflow automation.
+- 🌱 **Deepening my skills in:** API architecture with Python (FastAPI & Django REST) and Node.js (Express).
+- ⚡ **Beyond code:** Swimming, cycling, volunteering in the Scout Movement.
 
 ---
 
-### 🛠️ Stack & Ferramentas
+### 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,django,nodejs,express,postgres,mysql,linux,git,vscode,figma&theme=dark&perline=6&titles=true" height="165" alt="Tech Stack" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,django,nodejs,postgres,mysql,linux,git,vscode&theme=dark&perline=6&titles=true" height="165" alt="Tech Stack" />
 
 </div>
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 GitHub Stats
 
 <div align="center">
   <img height="170em" src="https://github-stats-extended.vercel.app/api?username=0Batista0&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=7ee787" alt="GitHub Stats" />
