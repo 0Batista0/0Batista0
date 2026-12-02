@@ -1,25 +1,24 @@
-<!-- ===================== BANNER ANIMADO ===================== -->
+<!-- ============= BANNER ANIMADO ============ -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0ea5e9,100:38bdf8&height=220&section=header&text=Felipe%20Batista&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Backend%20%E2%80%A2%20Data%20%E2%80%A2%20Automation&descSize=18&descAlignY=56" width="100%" alt="Banner" />
 </div>
 
 <div align="center">
 
-<!-- Animated Typing Text -->
+
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Information+Systems+Undergrad+%40+IFC;Building+APIs+with+Python+%26+Node.js;SQL+Queries%2C+BI+Dashboards+%26+Automation;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Contact Badges -->
+
 <a href="https://www.linkedin.com/in/felipe-batista-limas-067398226/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:felipebatistalimas@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=0Batista0&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -104,7 +103,7 @@ print(me.say_hi())
 <br/>
 
 <div align="center">
-  <!-- Streak de contribuições -->
+  
   <img src="https://streak-stats.demolab.com?user=0Batista0&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=7EE787&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=8B949E" alt="GitHub Streak" />
 </div>
 
@@ -124,5 +123,5 @@ print(me.say_hi())
   <img src="https://raw.githubusercontent.com/0Batista0/0Batista0/output/github-snake-dark.svg" alt="Snake eating my contributions" />
 </div>
 
-<!-- ===================== RODAPÉ ANIMADO ===================== -->
+<!-- ======== RODAPÉ ANIMADO ======= -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:0ea5e9,100:0d1117&height=120&section=footer" width="100%" alt="Footer" />
