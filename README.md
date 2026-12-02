@@ -69,7 +69,7 @@ print(me.say_hi())
 
 <div align="center">
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,django,nodejs,express,javascript,postgres,mysql,linux,git,github,vscode&theme=dark&perline=6&titles=true" alt="Tech Stack" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,django,nodejs,javascript,postgres,mysql,git,github&theme=dark&perline=6&titles=true" alt="Tech Stack" />
 
 </div>
 
