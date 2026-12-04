@@ -30,7 +30,7 @@
 
 I'm an **Information Systems** undergraduate student at Instituto Federal Catarinense (IFC - Araquari Campus), based in Joinville, Brazil.
 
-I work at the intersection of **backend development** and **data intelligence**, building RESTful APIs, modeling relational databases, and crafting SQL queries, analytical dashboards, and automated workflow processes.
+I work at the intersection of **backend development** and **data intelligence**, modeling relational databases, and crafting SQL queries, analytical dashboards, and automated workflow processes.
 
 - 🔭 **Currently working with:** PostgreSQL queries, analytical dashboards (BI), and workflow automation.
 - 🌱 **Deepening my skills in:** API architecture with Python (FastAPI & Django REST) and Node.js (Express).
